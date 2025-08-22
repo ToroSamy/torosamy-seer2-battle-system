@@ -1,0 +1,18 @@
+﻿{
+  "id": 0,
+  "anger_item": [1, 2, 3, 4, 5],
+  "health_item": [1, 1, 4, 5, 1, 4, 5, 7],
+  "sprites": [
+    {
+      "id": 97,
+      "nature": 24,
+      "base_points": [0, 0, 255, 0, 255, 0],
+      "individual_values": [10, 20, 30, 40, 50, 60],
+      "battle_skill": [0, 1, 2, 3],
+      "gender": 0,
+      "badged": true,
+      "experience": 0,
+      "davids": []
+    }
+  ]
+}

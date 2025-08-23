@@ -1,5 +1,4 @@
-﻿using System;
-using torosamy_seer2_battle_system.Script.battle;
+﻿using torosamy_seer2_battle_system.Script.battle;
 using torosamy_seer2_battle_system.Script.battle.single;
 using torosamy_seer2_battle_system.Script.effect.sub.skills;
 

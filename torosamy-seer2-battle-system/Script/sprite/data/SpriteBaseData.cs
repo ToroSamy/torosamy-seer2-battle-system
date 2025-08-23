@@ -1,7 +1,5 @@
-﻿using System;
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 using System.Text.Json;
-using torosamy_seer2_battle_system.Script.sprite.data.davids;
 using torosamy_seer2_battle_system.Script.sprite.original;
 
 namespace torosamy_seer2_battle_system.Script.sprite.data;
@@ -19,9 +17,7 @@ public sealed class SpriteBaseData{
     public bool Badged;
     //经验条
     public int Experience;
-    
-    //星魂 TODO
-    public SpriteDavidsData SpriteDavidsData;
+
 
     public SpriteBaseData(JsonElement root) {
         int index = 0;

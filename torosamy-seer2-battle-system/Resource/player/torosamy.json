@@ -6,13 +6,12 @@
     {
       "id": 9,
       "nature": 24,
-      "base_points": [255, 0, 255, 0, 255, 0],
+      "base_points": [255, 0, 0, 0, 255, 0],
       "individual_values": [128, 20, 30, 40, 50, 60],
       "battle_skill": [0, 1, 2, 3],
       "gender": 0,
       "badged": true,
-      "experience": 0,
-      "davids": []
+      "experience": 0
     }
   ]
 }

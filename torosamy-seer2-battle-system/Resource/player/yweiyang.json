@@ -11,8 +11,7 @@
       "battle_skill": [0, 1, 2, 3],
       "gender": 0,
       "badged": true,
-      "experience": 0,
-      "davids": []
+      "experience": 0
     }
   ]
 }
